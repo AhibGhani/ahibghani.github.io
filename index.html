@@ -1,0 +1,1462 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ahib Ghani — SEO Content Writer, Content Marketer & Web Content Strategist with 4 years of experience across 30+ websites and 7 AdSense-approved properties." />
+  <meta name="theme-color" content="#0b1120" />
+  <title>Ahib Ghani — SEO &amp; Content Marketing Specialist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          },
+          colors: {
+            obsidian: '#0B1120',
+            slateDeep: '#111827',
+            electric: '#2563EB',
+            skyAccent: '#38BDF8',
+            emeraldPulse: '#10B981'
+          }
+        }
+      }
+    };
+
+    // Writing Samples Reader Modal
+    const writingSamples = {
+      saas: {
+        kicker: 'Portfolio Writing Sample · B2B SaaS SEO Article',
+        title: 'How B2B SaaS Teams Turn Bottom-of-Funnel SEO Into Qualified Pipeline',
+        html: `
+          <div class="rounded-xl bg-slate-900 border border-slate-800 p-4 text-xs font-mono text-slate-300 space-y-1.5">
+            <div><strong class="text-sky-400">Target Keyword:</strong> bottom of funnel SaaS SEO strategy</div>
+            <div><strong class="text-sky-400">Search Intent:</strong> Commercial / Strategic (SaaS founders, Heads of Content &amp; Growth)</div>
+            <div><strong class="text-sky-400">Meta Title:</strong> Bottom-of-Funnel SaaS SEO: Turn Search Traffic Into Pipeline</div>
+            <div><strong class="text-sky-400">Meta Description:</strong> Stop chasing empty blog views. Learn how B2B SaaS teams capture high-intent buyers with comparison, use-case, and alternative pages.</div>
+          </div>
+
+          <p>Most B2B SaaS blogs have the same problem: traffic graphs pointing up and to the right, while sales demos stay flat. The culprit is rarely bad writing—it is publishing top-of-funnel glossary posts when your buyers are already searching for a solution to buy.</p>
+
+          <h4 class="font-display font-bold text-lg text-white pt-2">1. Start Where Buyers Already Hold Budget</h4>
+          <p>High-volume informational keywords ("what is CRM", "how to manage projects") attract students and early researchers. Bottom-of-funnel (BOFU) queries attract decision-makers comparing vendors this week. Before scaling educational guides, build out four core commercial page types:</p>
+          <ul class="list-disc pl-5 space-y-1.5 text-slate-300">
+            <li><strong class="text-white">Category &amp; Use-Case Pages:</strong> Specific workflows like "automated invoice software for agencies" rather than generic product overviews.</li>
+            <li><strong class="text-white">Honest Competitor Comparisons:</strong> "[Your Product] vs. [Competitor]" pages that acknowledge trade-offs instead of faking a 10/10 scorecard.</li>
+            <li><strong class="text-white">Alternative Pages:</strong> Targeting frustrated users actively searching "[Legacy Tool] alternatives" with migration clarity.</li>
+            <li><strong class="text-white">Integration Landing Pages:</strong> Capturing teams verifying whether your product connects cleanly to HubSpot, Slack, or Shopify.</li>
+          </ul>
+
+          <h4 class="font-display font-bold text-lg text-white pt-2">2. Match Page Structure to Buyer Skepticism</h4>
+          <p>B2B buyers skim before they commit. A BOFU article that buries the actual answer beneath 400 words of filler loses the reader before the second scroll. Lead with a direct verdict, back every claim with product mechanics (screenshots, workflow steps, pricing context), and place low-friction CTAs ("See how the workflow runs" or "Compare plans") right next to the problem you just solved.</p>
+
+          <h4 class="font-display font-bold text-lg text-white pt-2">3. Connect Editorial Content Back to Revenue Pages</h4>
+          <p>Informational content still matters—it builds topical authority and earns natural backlinks. The difference is intentional internal linking: every mid-funnel guide should pass authority and qualified readers directly to a relevant use-case or comparison page using descriptive, natural anchor text.</p>
+
+          <h4 class="font-display font-bold text-lg text-white pt-2">4. Measure Pipeline Signals, Not Just Impressions</h4>
+          <p>Track Google Search Console click-through rates alongside GA4 assisted conversions and demo-page visits. A 400-visit/month comparison page that books six qualified demos outperforms a 20,000-visit glossary post every single quarter.</p>
+
+          <div class="rounded-xl bg-blue-950/40 border border-blue-800/50 p-4 text-xs text-sky-200">
+            <strong>Editorial Note:</strong> This is an original portfolio writing sample authored by Muhammad Ahib Ghani to demonstrate B2B SaaS SEO structure, search-intent alignment, and concise editorial voice.
+          </div>
+        `
+      },
+      landing: {
+        kicker: 'Portfolio Writing Sample · Conversion Landing Page Copy',
+        title: 'High-Converting Service Landing Page Blueprint',
+        html: `
+          <div class="rounded-xl bg-slate-900 border border-slate-800 p-4 text-xs font-mono text-slate-300 space-y-1.5">
+            <div><strong class="text-emerald-400">Format:</strong> Full Website Service Page Copy (Wireframe-Ready)</div>
+            <div><strong class="text-emerald-400">Target Audience:</strong> Local &amp; B2B service buyers comparing providers</div>
+            <div><strong class="text-emerald-400">Conversion Goal:</strong> Qualified inspection / consultation bookings</div>
+          </div>
+
+          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 space-y-3">
+            <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-400">Section 01 · Above-the-Fold Hero</div>
+            <h4 class="font-display font-extrabold text-xl text-white">Know Every Hidden Issue Before You Sign the Closing Papers.</h4>
+            <p class="text-slate-300">Certified, same-day residential and commercial property inspections across Virginia—backed by high-resolution photo reports, thermal imaging, and clear repair priorities delivered within 24 hours.</p>
+            <p class="text-xs font-mono text-sky-300">[Primary CTA: Schedule Your Inspection] · [Secondary CTA: View a Sample Report]</p>
+          </div>
+
+          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 space-y-2.5">
+            <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-400">Section 02 · Problem → Solution Positioning</div>
+            <h4 class="font-display font-bold text-lg text-white">A fresh coat of paint hides expensive surprises.</h4>
+            <p class="text-slate-300">Moisture behind drywall, aging electrical panels, and roof flashing gaps rarely show up on a 15-minute walkthrough. Our 400+ point inspection gives you concrete leverage to negotiate repairs, adjust your offer, or walk away with confidence.</p>
+          </div>
+
+          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 space-y-2.5">
+            <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-400">Section 03 · 3-Step Frictionless Process</div>
+            <ol class="list-decimal pl-5 space-y-1.5 text-slate-300">
+              <li><strong class="text-white">Book Online in 2 Minutes:</strong> Pick your property size, add radon or thermal testing if needed, and lock your slot.</li>
+              <li><strong class="text-white">On-Site Walkthrough:</strong> Walk the property with your inspector or join via summary call—plain English, zero jargon.</li>
+              <li><strong class="text-white">Same-Day Digital Report:</strong> Interactive photos, safety flags, and repair summaries ready to share with your agent.</li>
+            </ol>
+          </div>
+
+          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-5 space-y-2.5">
+            <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-400">Section 04 · Objection-Handling Micro-FAQ</div>
+            <p class="text-slate-300"><strong class="text-white">How fast do I get my report?</strong> Every inspection report is delivered the same evening so you never miss a tight contingency deadline.</p>
+            <p class="text-slate-300"><strong class="text-white">Can I attend the inspection?</strong> Yes—we encourage buyers and agents to join the final 30-minute walkthrough so every question gets answered on site.</p>
+          </div>
+
+          <div class="rounded-xl bg-emerald-950/40 border border-emerald-800/50 p-4 text-xs text-emerald-200">
+            <strong>Copywriting Note:</strong> This is an original portfolio writing sample authored by Muhammad Ahib Ghani demonstrating conversion hierarchy, local-SEO service clarity, and objection handling.
+          </div>
+        `
+      }
+    };
+
+    const sampleModal = document.getElementById('sampleModal');
+    const smKicker = document.getElementById('smKicker');
+    const smTitle = document.getElementById('smTitle');
+    const smBody = document.getElementById('smBody');
+    const smClose = document.getElementById('smClose');
+
+    document.querySelectorAll('.sample-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const s = writingSamples[btn.dataset.sample];
+        if (!s) return;
+        smKicker.textContent = s.kicker;
+        smTitle.textContent = s.title;
+        smBody.innerHTML = s.html;
+        smBody.scrollTop = 0;
+        sampleModal.classList.remove('hidden');
+        sampleModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeSampleModal() {
+      sampleModal.classList.add('hidden');
+      sampleModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    smClose.addEventListener('click', closeSampleModal);
+    sampleModal.addEventListener('click', e => {
+      if (e.target === sampleModal) closeSampleModal();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !sampleModal.classList.contains('hidden')) closeSampleModal();
+    });
+  </script>
+  <style>
+    :root {
+      --bg-hero: #0B1120;
+      --grid-color: rgba(148, 163, 184, 0.08);
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #F8FAFC;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+    .hero-mesh {
+      background-color: var(--bg-hero);
+      background-image:
+        radial-gradient(at 85% 15%, rgba(56, 189, 248, 0.16) 0px, transparent 48%),
+        radial-gradient(at 15% 85%, rgba(37, 99, 235, 0.15) 0px, transparent 50%),
+        linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #38BDF8 0%, #60A5FA 50%, #A78BFA 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .portrait-frame {
+      position: relative;
+      border-radius: 1.75rem;
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow: 0 32px 72px -18px rgba(2, 6, 23, 0.85);
+      background: #0F172A;
+    }
+    .portrait-img {
+      filter: grayscale(100%) contrast(1.06);
+      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
+    }
+    .portrait-img:hover {
+      filter: grayscale(100%) contrast(1.1);
+    }
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      width: 0%;
+      z-index: 60;
+      background: linear-gradient(90deg, #38BDF8, #2563EB, #818CF8);
+      transition: width 0.08s linear;
+      pointer-events: none;
+    }
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1.5px;
+      background: #38BDF8;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .nav-link:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .panel-fade {
+      transition: opacity 0.24s ease, transform 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .panel-fade.is-swapping {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    #lightbox {
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    #lightbox.lb-open {
+      opacity: 1;
+    }
+    #lightbox .lb-dialog {
+      transform: scale(0.96) translateY(8px);
+      transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #lightbox.lb-open .lb-dialog {
+      transform: scale(1) translateY(0);
+    }
+    .card-hover {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 36px -14px rgba(15, 23, 42, 0.12);
+      border-color: #93C5FD;
+    }
+    .shot-thumb img {
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .shot-card:hover .shot-thumb img {
+      transform: scale(1.03);
+    }
+    .tab-btn[aria-selected="true"] {
+      background-color: #0B1120;
+      color: #FFFFFF;
+      border-color: #0B1120;
+      box-shadow: 0 8px 20px -6px rgba(11, 17, 32, 0.35);
+    }
+    .filter-btn[aria-pressed="true"] {
+      background-color: #2563EB;
+      color: #FFFFFF;
+      border-color: #2563EB;
+    }
+    .work-filter-btn[aria-pressed="true"] {
+      background-color: #0B1120;
+      color: #FFFFFF;
+      border-color: #0B1120;
+    }
+    @keyframes pulseDot {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.55); }
+      50% { box-shadow: 0 0 0 7px rgba(16, 185, 129, 0); }
+    }
+    .status-dot {
+      animation: pulseDot 2.4s infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .status-dot { animation: none; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-600 selection:text-white">
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/70 bg-obsidian/90 backdrop-blur-xl text-slate-200">
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#home" class="font-display font-extrabold text-xl tracking-tight text-white flex items-center gap-1.5">
+        <span>AHIB</span><span class="text-skyAccent">.</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300" aria-label="Primary">
+        <a href="#showcase" class="nav-link hover:text-white transition-colors">Showcase</a>
+        <a href="#samples" class="nav-link hover:text-white transition-colors">Samples</a>
+        <a href="#expertise" class="nav-link hover:text-white transition-colors">Expertise</a>
+        <a href="#process" class="nav-link hover:text-white transition-colors">Process</a>
+        <a href="#work" class="nav-link hover:text-white transition-colors">Case Studies</a>
+        <a href="#experience" class="nav-link hover:text-white transition-colors">Experience</a>
+        <a href="#directory" class="nav-link hover:text-white transition-colors">Directory</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-colors">Contact Me</a>
+      </nav>
+      <button id="menuBtn" type="button" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg border border-slate-700 text-slate-200 hover:bg-slate-800" aria-label="Toggle menu" aria-expanded="false">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <div id="mobileNav" class="hidden md:hidden border-t border-slate-800 bg-obsidian px-5 py-4 space-y-2 text-sm font-medium">
+      <a href="#showcase" class="block py-2 text-slate-300 hover:text-white">Showcase</a>
+      <a href="#samples" class="block py-2 text-slate-300 hover:text-white">Samples</a>
+      <a href="#expertise" class="block py-2 text-slate-300 hover:text-white">Expertise</a>
+      <a href="#process" class="block py-2 text-slate-300 hover:text-white">Process</a>
+      <a href="#work" class="block py-2 text-slate-300 hover:text-white">Case Studies</a>
+      <a href="#experience" class="block py-2 text-slate-300 hover:text-white">Experience</a>
+      <a href="#directory" class="block py-2 text-slate-300 hover:text-white">Directory</a>
+      <a href="#contact" class="block mt-2 text-center py-2.5 rounded-lg bg-blue-600 text-white font-semibold">Contact Me</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-Bleed Split-Screen Editorial Hero -->
+    <section id="home" class="hero-mesh text-white relative overflow-hidden border-b border-slate-800/80">
+      <div class="grid lg:grid-cols-12 min-h-[580px] lg:min-h-[660px]">
+        <!-- Left: Full-Bleed B&W Editorial Portrait (No Card Frame) -->
+        <div class="lg:col-span-5 relative overflow-hidden bg-obsidian min-h-[380px] sm:min-h-[460px] lg:min-h-full reveal visible">
+          <img
+            src="assets/images/ahib-portrait.jpg"
+            alt="Muhammad Ahib Ghani — SEO & Content Marketing Specialist"
+            class="portrait-img w-full h-full object-cover object-[50%_26%]"
+          />
+          <div class="pointer-events-none absolute inset-y-0 right-0 w-20 hidden lg:block bg-gradient-to-l from-[#0B1120] to-transparent"></div>
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 h-16 lg:hidden bg-gradient-to-t from-[#0B1120] to-transparent"></div>
+        </div>
+
+        <!-- Right: Clean Dark Editorial Typography, Metrics & Actions -->
+        <div class="lg:col-span-7 flex items-center px-6 py-12 sm:px-10 lg:px-14 xl:px-16 reveal visible">
+          <div class="max-w-xl">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/80 text-xs font-mono uppercase tracking-wider text-sky-300 mb-6">
+              <span class="w-2 h-2 rounded-full bg-emeraldPulse status-dot"></span>
+              Available · Worldwide Remote &amp; Islamabad / Rawalpindi
+            </div>
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl xl:text-6xl leading-[1.05] tracking-tight text-white">
+              Search-led content that earns <span class="gradient-text">clicks and revenue.</span>
+            </h1>
+            <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed">
+              I'm <strong class="text-white font-semibold">Muhammad Ahib Ghani</strong> — an SEO Content Writer, Content Marketer, and Web Content Strategist. Across 4 years and 30+ websites, I turn search intent into high-converting web copy, SEO articles, and e-commerce storefronts.
+            </p>
+
+            <!-- Clean Metrics Strip -->
+            <div class="grid grid-cols-3 gap-6 mt-7 pt-6 border-t border-slate-800 max-w-md">
+              <div>
+                <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">4 yrs</div>
+                <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-0.5">Experience</div>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">30+</div>
+                <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-0.5">Websites</div>
+              </div>
+              <div>
+                <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">7</div>
+                <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400 mt-0.5">AdSense Sites</div>
+              </div>
+            </div>
+
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a href="#showcase" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-all shadow-lg shadow-blue-600/25">
+                See Live Work &amp; Proof
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a href="assets/Ahib_Ghani_ATS_Resume.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition-all">
+                <i data-lucide="file-text" class="w-4 h-4 text-skyAccent"></i>
+                Download CV
+              </a>
+              <a href="assets/Ahib_Ghani_Portfolio.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition-all">
+                <i data-lucide="briefcase" class="w-4 h-4 text-skyAccent"></i>
+                Portfolio PDF
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-slate-600/80 hover:border-skyAccent text-slate-200 hover:text-white font-semibold text-sm transition-all">
+                Contact Me
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Showcase: Live Websites + Real Shopify Sales Proof + Archived Snapshots -->
+    <section id="showcase" class="py-16 sm:py-20 bg-slate-950 text-white border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 reveal">
+          <div class="max-w-2xl">
+            <span class="text-xs font-mono font-semibold uppercase tracking-widest text-sky-400">Proof &amp; Visual Showcase</span>
+            <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">
+              Live websites, e-commerce sales &amp; archived builds.
+            </h2>
+            <p class="mt-2.5 text-sm sm:text-base text-slate-400">Inspect the full-resolution screenshot or open the live website / Wayback snapshot directly.</p>
+          </div>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter visual showcase">
+            <button type="button" data-sfilter="all" aria-pressed="true" class="filter-btn px-3.5 py-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 text-xs font-semibold transition-all">All (8)</button>
+            <button type="button" data-sfilter="live" aria-pressed="false" class="filter-btn px-3.5 py-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 text-xs font-semibold transition-all">Live Sites</button>
+            <button type="button" data-sfilter="ecommerce" aria-pressed="false" class="filter-btn px-3.5 py-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 text-xs font-semibold transition-all">Shopify Sales</button>
+            <button type="button" data-sfilter="archived" aria-pressed="false" class="filter-btn px-3.5 py-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 text-xs font-semibold transition-all">Archived Builds</button>
+          </div>
+        </div>
+
+        <div id="showcaseGrid" class="mt-9 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- 1. Axium Inspections (LIVE) -->
+          <article data-scategory="live" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="axium" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-slate-800 border-b border-slate-800 block text-left">
+                <img src="assets/images/axium-inspections.jpg" alt="Axium Inspections screenshot" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">Local SEO · US</span>
+                  <span class="inline-flex items-center gap-1 text-[10px] text-emerald-400 font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Live</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">Axium Inspections</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Service-page copy, local SEO structure &amp; internal linking.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4 flex items-center gap-2">
+              <button type="button" data-shot="axium" class="shot-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-100 transition-colors">
+                <i data-lucide="image" class="w-3.5 h-3.5 text-skyAccent"></i> Screenshot
+              </button>
+              <a href="https://axiuminspections.com" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white transition-colors">
+                Visit Site <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Clatterbuck Inspections (LIVE) -->
+          <article data-scategory="live" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="clatterbuck" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-slate-800 border-b border-slate-800 block text-left">
+                <img src="assets/images/clatterbuck-inspections.jpg" alt="Clatterbuck Home Inspections screenshot" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">Local SEO · US</span>
+                  <span class="inline-flex items-center gap-1 text-[10px] text-emerald-400 font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Live</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">Clatterbuck Inspections</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Virginia home inspection, radon &amp; water testing SEO copy.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4 flex items-center gap-2">
+              <button type="button" data-shot="clatterbuck" class="shot-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-100 transition-colors">
+                <i data-lucide="image" class="w-3.5 h-3.5 text-skyAccent"></i> Screenshot
+              </button>
+              <a href="https://clatterbuckinspections.com" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white transition-colors">
+                Visit Site <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. ManiSofts (LIVE) -->
+          <article data-scategory="live" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="manisofts" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-slate-800 border-b border-slate-800 block text-left">
+                <img src="assets/images/manisofts.jpg" alt="ManiSofts screenshot" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">Agency &amp; B2B</span>
+                  <span class="inline-flex items-center gap-1 text-[10px] text-emerald-400 font-semibold"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Live</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">ManiSofts</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Amazon agency copy, service pages, SEO blogs &amp; WordPress ops.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4 flex items-center gap-2">
+              <button type="button" data-shot="manisofts" class="shot-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-100 transition-colors">
+                <i data-lucide="image" class="w-3.5 h-3.5 text-skyAccent"></i> Screenshot
+              </button>
+              <a href="https://manisofts.com" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white transition-colors">
+                Visit Site <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Shopify Store #1 Orders (E-COMMERCE PROOF) -->
+          <article data-scategory="ecommerce" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="shopify1" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-slate-800 border-b border-slate-800 block text-left">
+                <img src="assets/images/shopify-sales-1.jpg" alt="Shopify fulfilled orders dashboard 1" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-emerald-400">Shopify Proof</span>
+                  <span class="text-[10px] text-slate-400 font-medium">Redacted</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">Shopify Storefront Orders</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Consistent paid &amp; fulfilled online store orders ($20–$78 AOV, upsells enabled).</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="shopify1" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Sales Proof
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Shopify Store #2 Orders (E-COMMERCE PROOF) -->
+          <article data-scategory="ecommerce" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-emerald-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="shopify2" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-slate-800 border-b border-slate-800 block text-left">
+                <img src="assets/images/shopify-sales-2.jpg" alt="Shopify fulfilled orders dashboard 2" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-emerald-400">Shopify Proof</span>
+                  <span class="text-[10px] text-slate-400 font-medium">Redacted</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">E-Commerce Store Orders</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Storefront copy &amp; product merchandising supporting 35+ fulfilled orders shown.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <button type="button" data-shot="shopify2" class="shot-btn w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition-colors">
+                <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Inspect Sales Proof
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. AWKITS (ARCHIVED: Screenshot + Direct Wayback Snapshot) -->
+          <article data-scategory="archived" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="awkits" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-slate-800 border-b border-slate-800 block text-left">
+                <img src="assets/images/awkits.jpg" alt="AWKITS saved screenshot" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">B2B Web Dev</span>
+                  <span class="text-[10px] text-slate-400 font-medium">Archived</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">AWKITS</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Web development landing page copy, UX messaging &amp; platform pages.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4 flex items-center gap-2">
+              <button type="button" data-shot="awkits" class="shot-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-100 transition-colors">
+                <i data-lucide="image" class="w-3.5 h-3.5 text-skyAccent"></i> Screenshot
+              </button>
+              <a href="https://web.archive.org/web/2023/https://awkits.com" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-700 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+                Archive <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. Digerian (ARCHIVED: Screenshot + Direct Wayback Snapshot) -->
+          <article data-scategory="archived" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="digerian" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-slate-800 border-b border-slate-800 block text-left">
+                <img src="assets/images/digerian.jpg" alt="Digerian saved screenshot" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">IT &amp; Digital Agency</span>
+                  <span class="text-[10px] text-slate-400 font-medium">Archived</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">Digerian</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Agency website copy, service positioning &amp; SEO content structure.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4 flex items-center gap-2">
+              <button type="button" data-shot="digerian" class="shot-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-100 transition-colors">
+                <i data-lucide="image" class="w-3.5 h-3.5 text-skyAccent"></i> Screenshot
+              </button>
+              <a href="https://web.archive.org/web/2023/https://digerian.com" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-700 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+                Archive <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- 8. MS Billing Services (ARCHIVED: Screenshot + Direct Wayback Snapshot) -->
+          <article data-scategory="archived" class="shot-card group rounded-2xl bg-slate-900 border border-slate-800 hover:border-sky-500/60 overflow-hidden transition-all reveal flex flex-col justify-between">
+            <div>
+              <button type="button" data-shot="msbilling" class="shot-btn shot-thumb relative h-44 w-full overflow-hidden bg-slate-800 border-b border-slate-800 block text-left">
+                <img src="assets/images/ms-billing-services.jpg" alt="MS Billing Services saved screenshot" class="w-full h-full object-cover object-top" />
+              </button>
+              <div class="p-4">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-mono uppercase tracking-wider text-sky-400">Healthcare B2B</span>
+                  <span class="text-[10px] text-slate-400 font-medium">Archived</span>
+                </div>
+                <h3 class="mt-1.5 font-display font-bold text-base text-white">MS Billing Services</h3>
+                <p class="mt-1 text-xs text-slate-400 leading-relaxed">Medical billing, credentialing &amp; RCM service copy for US practices.</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4 flex items-center gap-2">
+              <button type="button" data-shot="msbilling" class="shot-btn flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-100 transition-colors">
+                <i data-lucide="image" class="w-3.5 h-3.5 text-skyAccent"></i> Screenshot
+              </button>
+              <a href="https://web.archive.org/web/2023/https://msbillingservices.com" target="_blank" rel="noopener" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-slate-700 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+                Archive <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Quick Bar of Additional Live Client Sites -->
+        <div class="mt-8 p-5 rounded-2xl bg-slate-900/90 border border-slate-800 flex flex-wrap items-center justify-between gap-4 reveal">
+          <div class="flex items-center gap-2.5 text-sm text-slate-300">
+            <span class="w-2 h-2 rounded-full bg-emeraldPulse"></span>
+            <span class="font-semibold text-white">More Live Client Websites:</span>
+          </div>
+          <div class="flex flex-wrap gap-2.5">
+            <a href="https://eliteinspections.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+              EliteInspections.com <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="https://ttbservices.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+              TTBServices.com <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+            <a href="https://digilatics.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-blue-600 text-xs font-semibold text-white transition-colors">
+              Digilatics.com <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Writing Samples Section -->
+    <section id="samples" class="py-16 sm:py-20 bg-slate-900 text-white border-b border-slate-800">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-sky-400">Writing Samples</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-white">
+            Read how I think and write.
+          </h2>
+          <p class="mt-2.5 text-sm sm:text-base text-slate-400">Two original, clearly labelled portfolio samples showing my B2B SaaS SEO structure and conversion landing-page copywriting.</p>
+        </div>
+
+        <div class="mt-9 grid md:grid-cols-2 gap-6">
+          <!-- Sample 1: B2B SaaS SEO Article -->
+          <article class="rounded-2xl bg-slate-950 border border-slate-800 hover:border-sky-500/60 p-7 transition-all reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-sky-400">Sample 01 · B2B SaaS SEO</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-blue-500/15 text-sky-300 border border-sky-500/30">Portfolio Sample</span>
+              </div>
+              <h3 class="mt-3 font-display font-bold text-xl text-white leading-snug">
+                How B2B SaaS Teams Turn Bottom-of-Funnel SEO Into Qualified Pipeline
+              </h3>
+              <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+                Includes my full SEO brief (target keyword, search intent, meta title/description, internal linking plan) followed by a crisp, fluff-free B2B editorial article.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2 text-[11px] font-mono text-slate-300">
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Search Intent</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">BOFU Strategy</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">On-Page Structure</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-5 border-t border-slate-800">
+              <button type="button" data-sample="saas" class="sample-btn w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-sm font-semibold text-white transition-colors">
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+                Read Full SEO Article
+              </button>
+            </div>
+          </article>
+
+          <!-- Sample 2: Conversion Landing Page Copy -->
+          <article class="rounded-2xl bg-slate-950 border border-slate-800 hover:border-emerald-500/60 p-7 transition-all reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-emerald-400">Sample 02 · Conversion Copy</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">Portfolio Sample</span>
+              </div>
+              <h3 class="mt-3 font-display font-bold text-xl text-white leading-snug">
+                High-Converting Service Landing Page Blueprint (Local &amp; B2B Services)
+              </h3>
+              <p class="mt-2.5 text-sm text-slate-400 leading-relaxed">
+                Complete wireframe-ready website copy — hero value prop, proof bar, pain-to-outcome blocks, process steps, objection-busting FAQs, and conversion CTAs.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2 text-[11px] font-mono text-slate-300">
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Landing Page Copy</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">CRO Messaging</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-800">Buyer Psychology</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-5 border-t border-slate-800">
+              <button type="button" data-sample="landing" class="sample-btn w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-sm font-semibold text-white transition-colors">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                Read Full Landing Page Copy
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Expertise Section -->
+    <section id="expertise" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-blue-600">Expertise</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-slate-900">
+            Where I add the most value.
+          </h2>
+          <p class="mt-2.5 text-slate-600">End-to-end execution from keyword research to published, conversion-ready pages.</p>
+        </div>
+
+        <div class="mt-9 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-blue-600">01 / STRATEGY</span>
+              <i data-lucide="compass" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-slate-900">SEO &amp; Content Planning</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Keyword research, search intent mapping, competitor audits, topic clusters, and briefs.</p>
+          </article>
+
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-blue-600">02 / WRITING</span>
+              <i data-lucide="file-edit" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-slate-900">Web &amp; Long-Form Copy</h3>
+            <p class="mt-1.5 text-sm text-slate-600">SEO blogs, landing pages, B2B service pages, case studies, and crisp editorial proofreading.</p>
+          </article>
+
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-blue-600">03 / OPTIMIZATION</span>
+              <i data-lucide="sliders" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-slate-900">On-Page SEO</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Heading structure, metadata, semantic coverage, internal linking, and content refreshes.</p>
+          </article>
+
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-blue-600">04 / OPERATIONS</span>
+              <i data-lucide="globe" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-slate-900">WordPress &amp; Shopify Ops</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Full CMS publishing, layout QA, product merchandising, and multi-client delivery.</p>
+          </article>
+
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-blue-600">05 / E-COMMERCE</span>
+              <i data-lucide="shopping-bag" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-slate-900">Storefront &amp; Conversion Copy</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Product descriptions, category pages, and buyer-focused messaging built for orders.</p>
+          </article>
+
+          <article class="bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-blue-600">06 / DISTRIBUTION</span>
+              <i data-lucide="video" class="w-5 h-5 text-slate-400"></i>
+            </div>
+            <h3 class="mt-3 font-display font-bold text-lg text-slate-900">Social, Video &amp; AI Workflows</h3>
+            <p class="mt-1.5 text-sm text-slate-600">Social campaigns, short-form video scripts, voiceovers, and smart AI-assisted workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Workflow / Process Section -->
+    <section id="process" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-blue-600">How I Work</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-slate-900">
+            My 4-step content workflow.
+          </h2>
+        </div>
+
+        <div class="mt-7 flex flex-wrap gap-2.5 reveal" role="tablist" aria-label="Content workflow steps">
+          <button type="button" role="tab" aria-selected="true" data-step="0" class="tab-btn px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-700 font-semibold text-sm transition-all">01. Research &amp; Intent</button>
+          <button type="button" role="tab" aria-selected="false" data-step="1" class="tab-btn px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-700 font-semibold text-sm transition-all">02. Structure &amp; Brief</button>
+          <button type="button" role="tab" aria-selected="false" data-step="2" class="tab-btn px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-700 font-semibold text-sm transition-all">03. Writing &amp; On-Page SEO</button>
+          <button type="button" role="tab" aria-selected="false" data-step="3" class="tab-btn px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-700 font-semibold text-sm transition-all">04. Publish &amp; Refine</button>
+        </div>
+
+        <div id="processPanel" class="panel-fade mt-5 rounded-3xl bg-slate-900 text-white p-7 sm:p-9 grid md:grid-cols-12 gap-7 items-center reveal"></div>
+      </div>
+    </section>
+
+    <!-- Selected Case Studies -->
+    <section id="work" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 reveal">
+          <div class="max-w-2xl">
+            <span class="text-xs font-mono font-semibold uppercase tracking-widest text-blue-600">Case Studies</span>
+            <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-slate-900">
+              Proven across four content verticals.
+            </h2>
+          </div>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter case studies">
+            <button type="button" data-filter="all" aria-pressed="true" class="work-filter-btn px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-semibold transition-all">All</button>
+            <button type="button" data-filter="editorial" aria-pressed="false" class="work-filter-btn px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-semibold transition-all">Editorial &amp; AdSense</button>
+            <button type="button" data-filter="local" aria-pressed="false" class="work-filter-btn px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-semibold transition-all">Local SEO</button>
+            <button type="button" data-filter="agency" aria-pressed="false" class="work-filter-btn px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-semibold transition-all">Agency &amp; E-Commerce</button>
+            <button type="button" data-filter="wordpress" aria-pressed="false" class="work-filter-btn px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-slate-700 text-xs font-semibold transition-all">WordPress &amp; Walmart</button>
+          </div>
+        </div>
+
+        <div id="caseGrid" class="mt-9 grid md:grid-cols-2 gap-5">
+          <article data-category="editorial" class="case-item bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-600">01 · Editorial Publishing</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">7 AdSense Approvals</span>
+              </div>
+              <h3 class="mt-2.5 font-display font-bold text-lg text-slate-900">Editorial Publishing &amp; Google AdSense Readiness</h3>
+              <p class="mt-1 text-xs font-mono text-slate-500">Fashionlimerence.com · Techlimerence.com + 5 editorial sites</p>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                Led keyword research, long-form article writing, editorial planning, WordPress publishing, and on-page SEO alongside publishing teams—personally overseeing Google AdSense approval across 7 websites.
+              </p>
+            </div>
+          </article>
+
+          <article data-category="local" class="case-item bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-600">02 · Local SEO</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-blue-50 text-blue-700 border border-blue-200">4 Live US Sites</span>
+              </div>
+              <h3 class="mt-2.5 font-display font-bold text-lg text-slate-900">US Inspection &amp; Local Service Websites</h3>
+              <p class="mt-1 text-xs font-mono text-slate-500">Axium · Clatterbuck · Elite Inspections · TTB Services · Digilatics</p>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                Wrote conversion-focused service pages, location structures, on-page SEO, and internal linking across active US home-inspection and home-service brands tracked in Ahrefs and Semrush.
+              </p>
+            </div>
+          </article>
+
+          <article data-category="agency" class="case-item bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-600">03 · Agency &amp; E-Commerce</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-indigo-50 text-indigo-700 border border-indigo-200">Shopify &amp; B2B</span>
+              </div>
+              <h3 class="mt-2.5 font-display font-bold text-lg text-slate-900">Agency, B2B &amp; Shopify Storefront Operations</h3>
+              <p class="mt-1 text-xs font-mono text-slate-500">ManiSofts · Grouest · AWKITS · MS Billing Services</p>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                Delivered B2B service pages, product descriptions, storefront copy, CMS publishing, and SEO content operations supporting active Shopify order flow and multi-client agency accounts.
+              </p>
+            </div>
+          </article>
+
+          <article data-category="wordpress" class="case-item bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover reveal flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-600">04 · Client Builds</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-200 text-slate-700">Past Client Work</span>
+              </div>
+              <h3 class="mt-2.5 font-display font-bold text-lg text-slate-900">WordPress Builds &amp; Walmart Seller Onboarding</h3>
+              <p class="mt-1 text-xs font-mono text-slate-500">Techi-solutions.com · Aaroniz-collection.com · Gbprofessional1.com</p>
+              <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+                Built end-to-end WordPress client websites—structure, full web copy, and publishing—and managed the Walmart seller-account approval process for client storefronts.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-blue-600">Experience</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-slate-900">
+            4 years of hands-on growth.
+          </h2>
+        </div>
+
+        <div class="mt-10 relative border-l-2 border-slate-200 ml-3 sm:ml-4 pl-7 sm:pl-9 space-y-8">
+          <article class="relative reveal">
+            <span class="absolute -left-[37px] sm:-left-[45px] top-1.5 w-4 h-4 rounded-full bg-blue-600 ring-4 ring-blue-100"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-slate-900">Content &amp; E-Commerce Operations Lead</h3>
+                <div class="text-sm font-semibold text-blue-600">Grouest</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500 bg-white border border-slate-200 px-2.5 py-1 rounded-md">2024 – 2026</span>
+            </div>
+            <p class="mt-2 text-sm text-slate-600">Conversion-focused storefront copy, Shopify product descriptions, search-aligned brand messaging, and multi-client delivery.</p>
+          </article>
+
+          <article class="relative reveal">
+            <span class="absolute -left-[37px] sm:-left-[45px] top-1.5 w-4 h-4 rounded-full bg-slate-900 ring-4 ring-slate-200"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-slate-900">Founder &amp; Content Strategist</h3>
+                <div class="text-sm font-semibold text-blue-600">Monoxify</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500 bg-white border border-slate-200 px-2.5 py-1 rounded-md">2024</span>
+            </div>
+            <p class="mt-2 text-sm text-slate-600">Independent digital-services venture delivering website copy, keyword/competitor research, SEO content calendars, social campaigns, and voiceovers.</p>
+          </article>
+
+          <article class="relative reveal">
+            <span class="absolute -left-[37px] sm:-left-[45px] top-1.5 w-4 h-4 rounded-full bg-slate-900 ring-4 ring-slate-200"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-slate-900">Digital Marketing &amp; Content Manager</h3>
+                <div class="text-sm font-semibold text-blue-600">ManiSofts</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500 bg-white border border-slate-200 px-2.5 py-1 rounded-md">2022 – 2024</span>
+            </div>
+            <p class="mt-2 text-sm text-slate-600">Keyword &amp; SERP research, SEO articles, service pages, client case studies, WordPress publishing, and sales-funnel web copy.</p>
+          </article>
+
+          <article class="relative reveal">
+            <span class="absolute -left-[37px] sm:-left-[45px] top-1.5 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-slate-200"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-slate-900">Web Content Writer (Freelance)</h3>
+                <div class="text-sm font-semibold text-blue-600">Upwork</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500 bg-white border border-slate-200 px-2.5 py-1 rounded-md">2019 – 2021</span>
+            </div>
+            <p class="mt-2 text-sm text-slate-600">Delivered web content, blog articles, and SEO writing assignments for international freelance clients.</p>
+          </article>
+
+          <article class="relative reveal">
+            <span class="absolute -left-[37px] sm:-left-[45px] top-1.5 w-4 h-4 rounded-full bg-slate-300 ring-4 ring-slate-200"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <div>
+                <h3 class="font-display font-bold text-lg text-slate-900">Independent Digital Content Creator</h3>
+                <div class="text-sm font-semibold text-slate-500">Early Media &amp; Audience Building</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500 bg-white border border-slate-200 px-2.5 py-1 rounded-md">2017 – 2019</span>
+            </div>
+            <p class="mt-2 text-sm text-slate-600">Built my foundation in audience retention, video scripting, and organic distribution (50,000+ organic views).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Directory & Daily Stack -->
+    <section id="directory" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6">
+        <div class="max-w-2xl reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-blue-600">Project Directory</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-slate-900">
+            Live links &amp; direct archive snapshots.
+          </h2>
+          <p class="mt-2.5 text-sm text-slate-600">Live sites open directly; retired domains jump straight to their archived Wayback snapshot (no calendar hunting) or saved full-page screenshot.</p>
+        </div>
+
+        <div class="mt-9 grid md:grid-cols-2 gap-5">
+          <!-- Inspection & Local Services (ALL 4 LIVE) -->
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 reveal">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-display font-bold text-base text-slate-900">Inspection &amp; Local Services</h3>
+              <span class="text-[11px] font-mono text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">All Live</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="https://axiuminspections.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-semibold text-slate-800 transition-colors">Axiuminspections.com ↗</a>
+              <a href="https://clatterbuckinspections.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-semibold text-slate-800 transition-colors">Clatterbuckinspections.com ↗</a>
+              <a href="https://eliteinspections.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-semibold text-slate-800 transition-colors">Eliteinspections.com ↗</a>
+              <a href="https://ttbservices.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-semibold text-slate-800 transition-colors">TTBServices.com ↗</a>
+            </div>
+          </div>
+
+          <!-- Agency, B2B & E-Commerce -->
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 reveal">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-display font-bold text-base text-slate-900">Agency, B2B &amp; E-Commerce</h3>
+              <span class="text-[11px] font-mono text-blue-700 bg-blue-50 border border-blue-200 px-2 py-0.5 rounded-full">Live + Archives</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="https://manisofts.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-semibold text-slate-800 transition-colors">Manisofts.com ↗</a>
+              <a href="https://digilatics.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-semibold text-slate-800 transition-colors">Digilatics.com ↗</a>
+              <span class="inline-flex items-center rounded-lg border border-slate-200 bg-white overflow-hidden text-xs">
+                <a href="https://web.archive.org/web/2023/https://awkits.com" target="_blank" rel="noopener" class="px-2.5 py-1.5 font-medium text-slate-700 hover:text-blue-600">AWKITS.com (Archive ↗)</a>
+                <button type="button" data-shot="awkits" class="shot-btn px-2 py-1.5 bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-600 border-l border-slate-200 transition-colors" title="View screenshot">Img</button>
+              </span>
+              <span class="inline-flex items-center rounded-lg border border-slate-200 bg-white overflow-hidden text-xs">
+                <a href="https://web.archive.org/web/2023/https://msbillingservices.com" target="_blank" rel="noopener" class="px-2.5 py-1.5 font-medium text-slate-700 hover:text-blue-600">MSBillingServices.com (Archive ↗)</a>
+                <button type="button" data-shot="msbilling" class="shot-btn px-2 py-1.5 bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-600 border-l border-slate-200 transition-colors" title="View screenshot">Img</button>
+              </span>
+              <a href="https://web.archive.org/web/2024/https://grouest.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-medium text-slate-700 transition-colors">Grouest.com (Archive ↗)</a>
+            </div>
+          </div>
+
+          <!-- Editorial, Tech & Publishing -->
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 reveal">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-display font-bold text-base text-slate-900">Editorial, Tech &amp; Publishing</h3>
+              <span class="text-[11px] font-mono text-slate-600 bg-slate-200/70 px-2 py-0.5 rounded-full">Direct Archives</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="inline-flex items-center rounded-lg border border-slate-200 bg-white overflow-hidden text-xs">
+                <a href="https://web.archive.org/web/2023/https://digerian.com" target="_blank" rel="noopener" class="px-2.5 py-1.5 font-medium text-slate-700 hover:text-blue-600">Digerian.com (Archive ↗)</a>
+                <button type="button" data-shot="digerian" class="shot-btn px-2 py-1.5 bg-slate-100 hover:bg-blue-600 hover:text-white text-slate-600 border-l border-slate-200 transition-colors" title="View screenshot">Img</button>
+              </span>
+              <a href="https://web.archive.org/web/2023/https://techlimerence.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-medium text-slate-700 transition-colors">Techlimerence.com (Archive ↗)</a>
+              <a href="https://web.archive.org/web/2023/https://fashionlimerence.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-medium text-slate-700 transition-colors">Fashionlimerence.com (Archive ↗)</a>
+              <a href="https://web.archive.org/web/2023/https://apkdroid.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-medium text-slate-700 transition-colors">Apkdroid.com (Archive ↗)</a>
+              <a href="https://web.archive.org/web/2023/https://apksphere.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-medium text-slate-700 transition-colors">Apksphere.com (Archive ↗)</a>
+            </div>
+          </div>
+
+          <!-- Walmart Client Builds -->
+          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 reveal">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-display font-bold text-base text-slate-900">Walmart Client Builds</h3>
+              <span class="text-[11px] font-mono text-slate-600 bg-slate-200/70 px-2 py-0.5 rounded-full">Direct Archives</span>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <a href="https://web.archive.org/web/2023/https://techi-solutions.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-medium text-slate-700 transition-colors">Techi-solutions.com (Archive ↗)</a>
+              <a href="https://web.archive.org/web/2023/https://aaroniz-collection.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-medium text-slate-700 transition-colors">Aaroniz-collection.com (Archive ↗)</a>
+              <a href="https://web.archive.org/web/2023/https://gbprofessional1.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-200 bg-white hover:border-blue-500 hover:text-blue-600 text-xs font-medium text-slate-700 transition-colors">Gbprofessional1.com (Archive ↗)</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Daily Stack -->
+        <div class="mt-12 reveal">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-blue-600">Tools &amp; Platforms</span>
+          <h3 class="mt-1.5 font-display font-bold text-xl text-slate-900">My daily stack.</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">WordPress</span>
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">Shopify</span>
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">Ahrefs</span>
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">Semrush</span>
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">Google Search Console</span>
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">Google Analytics 4</span>
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">Yoast SEO</span>
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">Short-Form Video</span>
+            <span class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700">AI-Assisted Workflows</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="hero-mesh text-white py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 reveal">
+        <div class="max-w-2xl">
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-sky-300">Let's Talk</span>
+          <h2 class="mt-2 font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-white">
+            Need content that actually converts?
+          </h2>
+          <p class="mt-4 text-slate-300 text-base sm:text-lg leading-relaxed">
+            I'm open to SEO Content Writer, Content Marketing, and Web Content Strategist roles — remote worldwide (English-speaking teams) or on-site/hybrid in Rawalpindi and Islamabad.
+          </p>
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a href="mailto:ahibghani@gmail.com" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-obsidian hover:bg-sky-50 font-bold text-sm transition-all">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Email Me Directly
+            </a>
+            <button id="copyEmailBtn" type="button" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition-all">
+              <i data-lucide="copy" class="w-4 h-4 text-skyAccent"></i>
+              Copy ahibghani@gmail.com
+            </button>
+          </div>
+          <div class="mt-7 flex flex-wrap items-center gap-6 text-sm text-slate-300">
+            <a href="https://www.linkedin.com/in/ahibghani" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+              LinkedIn <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+            <a href="https://wa.me/923176893369" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 hover:text-white transition-colors">
+              WhatsApp (+92 317 6893369) <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-950 text-slate-400 py-6 border-t border-slate-800/80 text-xs">
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 flex flex-wrap items-center justify-between gap-3">
+      <span>© <span id="year"></span> Muhammad Ahib Ghani. All rights reserved.</span>
+      <span class="font-mono">SEO · Content Marketing · Web Strategy</span>
+    </div>
+  </footer>
+
+  <!-- Fixed Un-Squished Scrollable Full-Page Lightbox Modal -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/92 backdrop-blur-md p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-dialog bg-slate-900 border border-slate-700 rounded-2xl max-w-5xl w-full h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="shrink-0 flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 border-b border-slate-800 bg-slate-900">
+        <div>
+          <h3 id="lbTitle" class="font-display font-bold text-white text-base">Preview</h3>
+          <p id="lbSub" class="text-xs text-slate-400 mt-0.5"></p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="lbZoomBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition-colors">
+            <i data-lucide="zoom-in" class="w-3.5 h-3.5 text-skyAccent"></i>
+            <span id="lbZoomLabel">Full Size</span>
+          </button>
+          <a id="lbLiveLink" href="#" target="_blank" rel="noopener" class="hidden items-center gap-1.5 px-3.5 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white transition-colors">
+            <span id="lbLinkText">Visit Live Site</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+          <button id="lbClose" type="button" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" aria-label="Close preview">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Block-level scroll area (NOT flex!) so tall screenshots NEVER squish vertically -->
+      <div id="lbScroll" class="flex-1 min-h-0 overflow-y-auto overflow-x-auto p-4 sm:p-6 bg-slate-950">
+        <img id="lbImg" src="" alt="Full preview" class="block mx-auto w-full max-w-4xl h-auto rounded-lg shadow-2xl border border-slate-800" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Writing Sample Reader Modal -->
+  <div id="sampleModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/92 backdrop-blur-md p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-3xl w-full h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="shrink-0 flex items-center justify-between gap-3 px-6 py-4 border-b border-slate-800 bg-slate-900">
+        <div>
+          <span id="smKicker" class="text-[11px] font-mono uppercase tracking-widest text-sky-400">Portfolio Sample</span>
+          <h3 id="smTitle" class="font-display font-bold text-white text-base sm:text-lg mt-0.5">Sample</h3>
+        </div>
+        <button id="smClose" type="button" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" aria-label="Close reader">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="smBody" class="flex-1 min-h-0 overflow-y-auto px-6 sm:px-8 py-6 bg-slate-950 text-slate-200 space-y-5 text-sm sm:text-base leading-relaxed"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm font-medium shadow-2xl">
+    <i data-lucide="check-circle" class="w-4 h-4 text-emeraldPulse shrink-0"></i>
+    <span id="toastMsg">Copied to clipboard</span>
+  </div>
+
+  <script>
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileNav.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isHidden));
+    });
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Toast Helper
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toastMsg');
+    let toastTimer = null;
+    function showToast(message) {
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    // Copy Email
+    document.getElementById('copyEmailBtn').addEventListener('click', () => {
+      const email = 'ahibghani@gmail.com';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => {
+          showToast('Copied ahibghani@gmail.com');
+        }).catch(() => fallbackCopy(email));
+      } else {
+        fallbackCopy(email);
+      }
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Copied ahibghani@gmail.com');
+      } catch (e) {
+        showToast('Email: ahibghani@gmail.com');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Document Buttons (Preview-safe; swapped to direct PDF links in Vercel ZIP)
+    document.querySelectorAll('.doc-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const type = btn.dataset.doc === 'cv' ? 'ATS Resume PDF' : 'Portfolio PDF';
+        showToast(type + ' downloads automatically when hosted via the Vercel ZIP.');
+      });
+    });
+
+    // Showcase Category Filter
+    const sFilterBtns = document.querySelectorAll('.filter-btn');
+    const shotCards = document.querySelectorAll('.shot-card');
+    sFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.sfilter;
+        sFilterBtns.forEach(b => b.setAttribute('aria-pressed', 'false'));
+        btn.setAttribute('aria-pressed', 'true');
+        shotCards.forEach(card => {
+          const match = filter === 'all' || card.dataset.scategory === filter;
+          card.style.display = match ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Lightbox with Un-Squished Scroll, Zoom Toggle & Direct Site/Archive Button
+    const shots = {
+      axium: {
+        title: 'Axium Inspections',
+        sub: 'Local SEO · Service-page copy & internal linking (Colorado)',
+        src: 'assets/images/axium-inspections.jpg',
+        url: 'https://axiuminspections.com',
+        linkText: 'Visit Live Site'
+      },
+      clatterbuck: {
+        title: 'Clatterbuck Home Inspections',
+        sub: 'Local SEO · Service architecture & Virginia inspection copy',
+        src: 'assets/images/clatterbuck-inspections.jpg',
+        url: 'https://clatterbuckinspections.com',
+        linkText: 'Visit Live Site'
+      },
+      manisofts: {
+        title: 'ManiSofts',
+        sub: 'Agency & E-Commerce · Service pages, case studies & WordPress publishing',
+        src: 'assets/images/manisofts.jpg',
+        url: 'https://manisofts.com',
+        linkText: 'Visit Live Site'
+      },
+      shopify1: {
+        title: 'Shopify Storefront Orders (Proof 1)',
+        sub: 'Verified paid & fulfilled online orders · Customer names blurred for privacy',
+        src: 'assets/images/shopify-sales-1.jpg',
+        url: '',
+        linkText: ''
+      },
+      shopify2: {
+        title: 'Shopify Storefront Orders (Proof 2)',
+        sub: 'Verified paid & fulfilled storefront orders · Customer names blurred for privacy',
+        src: 'assets/images/shopify-sales-2.jpg',
+        url: '',
+        linkText: ''
+      },
+      awkits: {
+        title: 'AWKITS (Archived Build)',
+        sub: 'B2B Web Development · Landing page messaging & platform copy',
+        src: 'assets/images/awkits.jpg',
+        url: 'https://web.archive.org/web/2023/https://awkits.com',
+        linkText: 'Open Archive'
+      },
+      digerian: {
+        title: 'Digerian (Archived Build)',
+        sub: 'IT & Digital Agency · Website copy & service positioning',
+        src: 'assets/images/digerian.jpg',
+        url: 'https://web.archive.org/web/2023/https://digerian.com',
+        linkText: 'Open Archive'
+      },
+      msbilling: {
+        title: 'MS Billing Services (Archived Build)',
+        sub: 'Healthcare B2B · Medical billing & RCM service copy',
+        src: 'assets/images/ms-billing-services.jpg',
+        url: 'https://web.archive.org/web/2023/https://msbillingservices.com',
+        linkText: 'Open Archive'
+      }
+    };
+
+    const lightbox = document.getElementById('lightbox');
+    const lbTitle = document.getElementById('lbTitle');
+    const lbSub = document.getElementById('lbSub');
+    const lbImg = document.getElementById('lbImg');
+    const lbScroll = document.getElementById('lbScroll');
+    const lbLiveLink = document.getElementById('lbLiveLink');
+    const lbLinkText = document.getElementById('lbLinkText');
+    const lbZoomBtn = document.getElementById('lbZoomBtn');
+    const lbZoomLabel = document.getElementById('lbZoomLabel');
+    const lbClose = document.getElementById('lbClose');
+    let zoomed = false;
+
+    function setZoom(isZoomed) {
+      zoomed = isZoomed;
+      if (zoomed) {
+        lbImg.classList.remove('w-full', 'max-w-4xl');
+        lbImg.classList.add('w-auto', 'max-w-none');
+        lbZoomLabel.textContent = 'Fit Width';
+      } else {
+        lbImg.classList.add('w-full', 'max-w-4xl');
+        lbImg.classList.remove('w-auto', 'max-w-none');
+        lbZoomLabel.textContent = 'Full Size';
+      }
+    }
+
+    lbZoomBtn.addEventListener('click', () => setZoom(!zoomed));
+
+    document.querySelectorAll('.shot-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = shots[btn.dataset.shot];
+        if (!item) return;
+        lbTitle.textContent = item.title;
+        lbSub.textContent = item.sub;
+        lbImg.src = item.src;
+        lbImg.alt = item.title;
+        setZoom(false);
+        lbScroll.scrollTop = 0;
+        lbScroll.scrollLeft = 0;
+        if (item.url) {
+          lbLiveLink.href = item.url;
+          lbLinkText.textContent = item.linkText || 'Visit Site';
+          lbLiveLink.classList.remove('hidden');
+          lbLiveLink.classList.add('inline-flex');
+        } else {
+          lbLiveLink.href = '#';
+          lbLiveLink.classList.add('hidden');
+          lbLiveLink.classList.remove('inline-flex');
+        }
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+        requestAnimationFrame(() => lightbox.classList.add('lb-open'));
+        document.body.style.overflow = 'hidden';
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('lb-open');
+      setTimeout(() => {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+        document.body.style.overflow = '';
+      }, 200);
+    }
+    lbClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+    });
+
+    // Interactive 4-Step Process Tabs
+    const processSteps = [
+      {
+        num: 'STEP 01',
+        title: 'Keyword Research & Search Intent',
+        desc: 'Before I write a single line, I map what your audience is actually searching for, audit ranking competitors, and pinpoint the gaps they missed.',
+        deliverables: ['Target & secondary keywords', 'Search intent classification', 'Competitor SERP gap notes']
+      },
+      {
+        num: 'STEP 02',
+        title: 'Content Architecture & Briefs',
+        desc: 'I build a clear heading hierarchy (H1–H3), define the angle, map internal links, and align the page structure with your conversion goal.',
+        deliverables: ['SEO-ready outline & H-tags', 'Internal linking plan', 'Clear reader CTA path']
+      },
+      {
+        num: 'STEP 03',
+        title: 'Human-First Writing & On-Page SEO',
+        desc: 'I draft sharp, scannable copy written for real decision-makers—weaving in semantic keywords and clean metadata without robotic stuffing.',
+        deliverables: ['Publication-ready draft', 'Title tag & meta description', 'Tight editorial proofreading']
+      },
+      {
+        num: 'STEP 04',
+        title: 'CMS Publishing & Ongoing Refinement',
+        desc: 'I publish directly in WordPress or Shopify, QA mobile readability and links, and track GSC and GA4 signals to guide content updates.',
+        deliverables: ['WordPress / Shopify upload', 'GSC & GA4 check-ins', 'Iterative content refreshes']
+      }
+    ];
+
+    const processPanel = document.getElementById('processPanel');
+    const tabBtns = document.querySelectorAll('.tab-btn');
+
+    function renderStep(idx) {
+      const s = processSteps[idx];
+      processPanel.innerHTML = `
+        <div class="md:col-span-7">
+          <div class="font-mono text-xs text-sky-300 tracking-widest">${s.num}</div>
+          <h3 class="mt-2 font-display font-bold text-2xl sm:text-3xl text-white">${s.title}</h3>
+          <p class="mt-3 text-slate-300 leading-relaxed">${s.desc}</p>
+        </div>
+        <div class="md:col-span-5 bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5">
+          <div class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">What You Get</div>
+          <ul class="space-y-2.5 text-sm text-slate-100">
+            ${s.deliverables.map(d => `<li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-skyAccent shrink-0"></span><span>${d}</span></li>`).join('')}
+          </ul>
+        </div>
+      `;
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach(b => b.setAttribute('aria-selected', 'false'));
+        btn.setAttribute('aria-selected', 'true');
+        processPanel.classList.add('is-swapping');
+        setTimeout(() => {
+          renderStep(Number(btn.dataset.step));
+          processPanel.classList.remove('is-swapping');
+        }, 160);
+      });
+    });
+    renderStep(0);
+
+    // Case Study Filter
+    const workFilterBtns = document.querySelectorAll('.work-filter-btn');
+    const caseItems = document.querySelectorAll('.case-item');
+
+    workFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        workFilterBtns.forEach(b => b.setAttribute('aria-pressed', 'false'));
+        btn.setAttribute('aria-pressed', 'true');
+        caseItems.forEach(card => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.style.display = match ? 'flex' : 'none';
+        });
+      });
+    });
+
+    // Minimal Scroll Progress Bar
+    const scrollBar = document.getElementById('scrollProgress');
+    function updateScrollBar() {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      scrollBar.style.width = max > 0 ? Math.min(100, (window.scrollY / max) * 100) + '%' : '0%';
+    }
+    window.addEventListener('scroll', updateScrollBar, { passive: true });
+    updateScrollBar();
+
+    // Staggered Scroll Reveal
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      revealEls.forEach(el => {
+        const parent = el.parentElement;
+        if (parent && parent.classList.contains('grid')) {
+          const idx = Array.from(parent.children).indexOf(el);
+          if (idx > 0) el.style.transitionDelay = Math.min(idx * 65, 260) + 'ms';
+        }
+      });
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      revealEls.forEach(el => observer.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('visible'));
+    }
+  </script>
+</body>
+</html>
