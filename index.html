@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth dark-theme">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -146,6 +146,7 @@
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape' && !sampleModal.classList.contains('hidden')) closeSampleModal();
     });
+
   </script>
   <style>
     :root {
@@ -288,6 +289,122 @@
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; transform: none; transition: none; }
       .status-dot { animation: none; }
+    }
+
+    /* Smooth Theme Transitions & Full Dark Mode Support */
+    body, section, article, .bg-white, .bg-slate-50 {
+      transition: background-color 0.28s ease, border-color 0.28s ease, color 0.22s ease;
+    }
+    html.dark-theme body {
+      background-color: #0B1120;
+      color: #F1F5F9;
+    }
+    html.dark-theme #expertise,
+    html.dark-theme #work,
+    html.dark-theme #directory {
+      background-color: #0B1120 !important;
+      border-color: #1E293B !important;
+    }
+    html.dark-theme #process,
+    html.dark-theme #experience {
+      background-color: #0F172A !important;
+      border-color: #1E293B !important;
+    }
+    html.dark-theme #expertise article,
+    html.dark-theme #work .case-item,
+    html.dark-theme #directory .bg-slate-50 {
+      background-color: #111827 !important;
+      border-color: #1E293B !important;
+    }
+    html.dark-theme #expertise article:hover,
+    html.dark-theme #work .case-item:hover {
+      border-color: #38BDF8 !important;
+    }
+    html.dark-theme .text-slate-900,
+    html.dark-theme .text-slate-800 {
+      color: #F8FAFC !important;
+    }
+    html.dark-theme .text-slate-700,
+    html.dark-theme .text-slate-600 {
+      color: #CBD5E1 !important;
+    }
+    html.dark-theme .text-slate-500 {
+      color: #94A3B8 !important;
+    }
+    html.dark-theme .text-blue-600 {
+      color: #38BDF8 !important;
+    }
+    html.dark-theme #directory a.bg-white,
+    html.dark-theme #directory span.bg-white,
+    html.dark-theme #experience span.bg-white {
+      background-color: #1E293B !important;
+      border-color: #334155 !important;
+      color: #E2E8F0 !important;
+    }
+    html.dark-theme #directory a.bg-white:hover,
+    html.dark-theme #directory button.shot-btn:hover {
+      border-color: #38BDF8 !important;
+      color: #FFFFFF !important;
+    }
+    html.dark-theme #directory button.shot-btn {
+      background-color: #0F172A !important;
+      border-color: #334155 !important;
+      color: #94A3B8 !important;
+    }
+    html.dark-theme #directory span.bg-slate-50 {
+      background-color: #1E293B !important;
+      border-color: #334155 !important;
+      color: #E2E8F0 !important;
+    }
+    html.dark-theme #directory .bg-slate-200\/70 {
+      background-color: #1E293B !important;
+      color: #CBD5E1 !important;
+    }
+    html.dark-theme #work .work-filter-btn,
+    html.dark-theme #process .tab-btn {
+      background-color: #1E293B !important;
+      border-color: #334155 !important;
+      color: #CBD5E1 !important;
+    }
+    html.dark-theme #work .work-filter-btn[aria-pressed="true"],
+    html.dark-theme #process .tab-btn[aria-selected="true"] {
+      background-color: #2563EB !important;
+      border-color: #2563EB !important;
+      color: #FFFFFF !important;
+    }
+    html.dark-theme #experience .border-slate-200 {
+      border-color: #334155 !important;
+    }
+    html.dark-theme #experience .ring-slate-200 {
+      --tw-ring-color: #1E293B !important;
+    }
+    html.dark-theme #experience .ring-blue-100 {
+      --tw-ring-color: rgba(37, 99, 235, 0.35) !important;
+    }
+    html.dark-theme #work .bg-slate-200 {
+      background-color: #1E293B !important;
+      color: #CBD5E1 !important;
+    }
+    html.dark-theme #work .bg-emerald-50 {
+      background-color: rgba(16, 185, 129, 0.14) !important;
+      border-color: rgba(16, 185, 129, 0.35) !important;
+      color: #6EE7B7 !important;
+    }
+    html.dark-theme #work .bg-blue-50,
+    html.dark-theme #directory .bg-blue-50 {
+      background-color: rgba(56, 189, 248, 0.14) !important;
+      border-color: rgba(56, 189, 248, 0.35) !important;
+      color: #7DD3FC !important;
+    }
+    html.dark-theme #work .bg-indigo-50 {
+      background-color: rgba(129, 140, 248, 0.14) !important;
+      border-color: rgba(129, 140, 248, 0.35) !important;
+      color: #A5B4FC !important;
+    }
+    html.dark-theme #directory .bg-emerald-50 {
+      background-color: rgba(16, 185, 129, 0.14) !important;
+      border-color: rgba(16, 185, 129, 0.35) !important;
+      color: #6EE7B7 !important;
     }
   </style>
 </head>
